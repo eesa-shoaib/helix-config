@@ -61,21 +61,9 @@ language servers, `clang-format`, `odinfmt`) and reports anything missing.
 
 ![es-gilded-charcoal](themes/screenshots/es-gilded-charcoal.png)
 
-### `es-cocytus.toml`
-
-![es-cocytus](themes/screenshots/es-cocytus.png)
-
-### `es-dark-like-wine.toml`
-
-![es-dark-like-wine](themes/screenshots/es-dark-like-wine.png)
-
 ### `es-godswood.toml`
 
 ![es-godswood](themes/screenshots/es-godswood.png)
-
-### `es-selva-oscura.toml`
-
-![es-selva-oscura](themes/screenshots/es-selva-oscura.png)
 
 ## Tip
 
