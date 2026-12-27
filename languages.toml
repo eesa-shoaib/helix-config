@@ -1,0 +1,99 @@
+[language-server.clangd]
+command = "clangd"
+args = ["--clang-tidy", "--background-index", "--pch-storage=memory", "--all-scopes-completion", "--completion-style=detailed", "--fallback-style=Microsoft"]
+
+[language-server.gopls]
+command = "gopls"
+
+[language-server.vtsls]
+command = "vtsls"
+args = ["--stdio"]
+
+[language-server.vtsls.config]
+javascript.format.placeOpenBraceOnNewLineForFunctions = true
+javascript.format.placeOpenBraceOnNewLineForControlBlocks = true
+typescript.format.placeOpenBraceOnNewLineForFunctions = true
+typescript.format.placeOpenBraceOnNewLineForControlBlocks = true
+vtsls.javascript.format.indentSize = 4
+vtsls.javascript.format.tabSize = 4
+vtsls.javascript.format.convertTabsToSpaces = true
+vtsls.typescript.format.indentSize = 4
+vtsls.typescript.format.tabSize = 4
+vtsls.typescript.format.convertTabsToSpaces = true
+
+[language-server.vue-language-server]
+command = "vue-language-server"
+args = ["--stdio"]
+
+[[language]]
+name = "vue"
+language-servers = ["vue-language-server", "vtsls"]
+auto-format = true
+
+[language-server.pyright]
+command = "pyright-langserver"
+args = ["--stdio"]
+
+[[language]]
+name = "c"
+language-servers = ["clangd"]
+auto-format = true
+indent = { tab-width = 4, unit = "    " }
+formatter = { command = "clang-format", args = ["--style=Microsoft"] }
+
+[[language]]
+name = "cpp"
+language-servers = ["clangd"]
+auto-format = true
+indent = { tab-width = 4, unit = "    " }
+formatter = { command = "clang-format", args = ["--style=Microsoft"] }
+
+[[language]]
+name = "go"
+language-servers = ["gopls"]
+auto-format = true
+indent = { tab-width = 4, unit = "    " }
+
+[[language]]
+name = "typescript"
+language-servers = ["vtsls"]
+auto-format = true
+indent = { tab-width = 4, unit = "    " }
+
+[[language]]
+name = "javascript"
+language-servers = ["vtsls"]
+auto-format = true
+indent = { tab-width = 4, unit = "    " }
+
+[[language]]
+name = "python"
+language-servers = ["pyright"]
+auto-format = true
+
+[[language]]
+name = "jsx"
+language-servers = ["vtsls"]
+auto-format = true
+indent = { tab-width = 4, unit = "    " }
+
+[[language]]
+name = "tsx"
+language-servers = ["vtsls"]
+auto-format = true
+indent = { tab-width = 4, unit = "    " }
+
+[language-server.tailwindcss]
+command = "tailwindcss-language-server"
+args = ["--stdio"]
+
+[[language]]
+name = "css"
+language-servers = ["tailwindcss"]
+
+[[language]]
+name = "odin"
+language-servers = ["ols"]
+auto-format = true
+indent = { tab-width = 4, unit = "    " }
+formatter = { command = "/home/eesa/.config/helix/formatters/odinfmt.sh" }

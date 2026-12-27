@@ -1,52 +1,86 @@
-# my-helix-themes
+# helix-config
 
-Custom themes for the [Helix](https://helix-editor.com/) editor. Tbh they are all inspired by on theme or another :).
+My personal [Helix](https://helix-editor.com/) configuration: editor settings,
+language server setup, custom themes, and formatters.
+
+## Structure
+
+```
+.
+├── config.toml        # Editor configuration
+├── languages.toml     # Language servers, formatters, and indentation
+├── formatters/        # Custom formatter wrapper and config (odinfmt)
+├── themes/            # Custom themes (es-*.toml) and screenshots
+└── install.sh         # Installs this config into ~/.config/helix
+```
+
+## Installation
+
+Clone the repo and run the install script:
+
+```sh
+git clone git@github.com:eesa-shoaib/helix-config.git
+cd helix-config
+./install.sh
+```
+
+The script copies `config.toml`, `languages.toml`, `themes/`, and `formatters/`
+into `${XDG_CONFIG_HOME:-$HOME/.config}/helix` and fixes up the formatter path
+for that location. You can also pass a different target directory:
+
+```sh
+./install.sh /path/to/helix-config-dir
+```
+
+It also checks for the external tools referenced by `languages.toml` (Helix,
+language servers, `clang-format`, `odinfmt`) and reports anything missing.
 
 ## Themes
 
 ### `es-miasma.toml`
 
-![es-miasma](screenshots/es-miasma.png)
+![es-miasma](themes/screenshots/es-miasma.png)
 
 ### `es-miasma-slate.toml`
 
-![es-miasma-slate](screenshots/es-miasma-slate.png)
+![es-miasma-slate](themes/screenshots/es-miasma-slate.png)
 
 ### `es-dragonglass.toml`
 
-![es-dragonglass](screenshots/es-dragonglass.png)
+![es-dragonglass](themes/screenshots/es-dragonglass.png)
 
 ### `es-dragonstone.toml`
 
-![es-dragonstone](screenshots/es-dragonstone.png)
+![es-dragonstone](themes/screenshots/es-dragonstone.png)
 
 ### `es-miasmi-claude.toml`
 
-![es-miasmi-claude](screenshots/es-miasmi-claude.png)
+![es-miasmi-claude](themes/screenshots/es-miasmi-claude.png)
 
 ### `es-gilded-charcoal.toml`
 
-![es-gilded-charcoal](screenshots/es-gilded-charcoal.png)
+![es-gilded-charcoal](themes/screenshots/es-gilded-charcoal.png)
 
 ### `es-cocytus.toml`
 
-![es-cocytus](screenshots/es-cocytus.png)
+![es-cocytus](themes/screenshots/es-cocytus.png)
 
 ### `es-dark-like-wine.toml`
 
-![es-dark-like-wine](screenshots/es-dark-like-wine.png)
+![es-dark-like-wine](themes/screenshots/es-dark-like-wine.png)
 
 ### `es-godswood.toml`
 
-![es-godswood](screenshots/es-godswood.png)
+![es-godswood](themes/screenshots/es-godswood.png)
 
 ### `es-selva-oscura.toml`
 
-![es-selva-oscura](screenshots/es-selva-oscura.png)
+![es-selva-oscura](themes/screenshots/es-selva-oscura.png)
 
 ## Tip
 
-To display borders around Helix popups, menus, and info boxes, and colored statusline mode badges, add these under `[editor]` in `~/.config/helix/config.toml`:
+To display borders around Helix popups, menus, and info boxes, and colored
+statusline mode badges, add these under `[editor]` in `config.toml`:
 
 ```toml
 popup-border = "all"

@@ -19,7 +19,7 @@
 "keyword" = "gold"
 "keyword.control" = { fg = "gold", modifiers = ["italic"] }
 "keyword.function" = "gold"
-"keyword.return" = "saffron"
+"keyword.control.return" = "saffron"
 "keyword.operator" = "stone"
 "function" = "saffron"
 "function.builtin" = "saffron"
@@ -92,13 +92,13 @@
 "ui.background.separator" = { fg = "edge", bg = "coal" }
 "ui.gutter" = { bg = "coal" }
 "ui.gutter.selected" = { bg = "charcoal" }
-"ui.linenr" = { fg = "dim" }
+"ui.linenr" = { fg = "#5c636a" }
 "ui.linenr.selected" = { fg = "gold", modifiers = ["bold"] }
-"ui.cursorline.primary" = { bg = "charcoal" }
-"ui.cursorline.secondary" = { bg = "slate" }
+"ui.cursorline.primary" = { bg = "slate" }
+"ui.cursorline.secondary" = { bg = "charcoal" }
 
 # Selection keeps syntax colors readable underneath
-"ui.selection" = { bg = "surface" }
+"ui.selection" = { bg = "ash" }
 "ui.selection.primary" = { bg = "surface" }
 
 "ui.cursor" = { fg = "coal", bg = "stone" }
@@ -119,7 +119,7 @@
 # Popups, menus, splits
 "ui.popup" = { fg = "edge", bg = "slate" }
 "ui.popup.info" = { fg = "edge", bg = "slate" }
-"ui.window" = { fg = "edge" }
+"ui.window" = { fg = "#5c636a" }
 "ui.help" = { fg = "chalk", bg = "slate" }
 "ui.menu" = { fg = "chalk", bg = "slate" }
 "ui.menu.selected" = { fg = "coal", bg = "gold", modifiers = ["bold"] }
